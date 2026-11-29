@@ -80,13 +80,13 @@ for i in range(n):
 ax = x(last + 3)
 s.append(f'<path d="M{ax:.1f},{py(Unow+300):.1f} L{ax:.1f},{py(64300):.1f}" stroke="#22c55e" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#ag)"/>')
 s.append(f'<path d="M{ax:.1f},{py(Lnow-300):.1f} L{ax:.1f},{py(55400):.1f}" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#ar)"/>')
-s.append(f'<text x="{ax+10:.1f}" y="{py(63300):.1f}" fill="#86efac" font-size="13" font-weight="700">45%: zamkn. 4h nad ~{f(round(Unow,-2))}</text>')
-s.append(f'<text x="{ax+10:.1f}" y="{py(56300):.1f}" fill="#fca5a5" font-size="13" font-weight="700">55%: zamkn. 4h pod ~{f(round(Lnow,-2))}</text>')
+s.append(f'<text x="{ax+10:.1f}" y="{py(63300):.1f}" fill="#86efac" font-size="13" font-weight="700">55%: zamkn. 4h nad ~{f(round(Unow,-2))}</text>')
+s.append(f'<text x="{ax+10:.1f}" y="{py(56300):.1f}" fill="#fca5a5" font-size="13" font-weight="700">45%: zamkn. 4h pod ~{f(round(Lnow,-2))}</text>')
 
 # apex marker
 apx_t = datetime.datetime.fromtimestamp(t[0] + 14400 * apex, PL)
 s.append(f'<circle cx="{x(ia):.1f}" cy="{py(lower(ia)):.1f}" r="4" fill="#f59e0b"/>')
-s.append(f'<text x="{x(ia):.1f}" y="{py(lower(ia))-12:.1f}" fill="#fbbf24" font-size="12.5" font-weight="700" text-anchor="middle">wierzchołek ~{apx_t.strftime("%d.%m %H:00")}</text>')
+s.append(f'<text x="{x(ia):.1f}" y="{py(lower(ia))-34:.1f}" fill="#fbbf24" font-size="12.5" font-weight="700" text-anchor="middle">wierzchołek ~{apx_t.strftime("%d.%m %H:00")}</text>')
 
 # price tag
 lp = c[-1]
