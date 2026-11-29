@@ -37,7 +37,7 @@ s.append(f'<text x="{(x(n)+X1)/2:.1f}" y="{Y0+18}" fill="#64748b" font-size="13"
 
 # horizontal levels
 levels = [
-    (66800, "#22c55e", "66–67k: likwidacje shortów (cel 🟢)"),
+    (66800, "#22c55e", "66–67k: likwidacje shortów"),
     (64534, "#86efac", "64 534: szczyt 23.11"),
     (62149, "#86efac", "62 149: potwierdzenie wybicia w górę"),
     (58733, "#fca5a5", "58 733: dołek 27.11, pęknięcie = 🔴"),
@@ -56,7 +56,7 @@ for v, col, lab in sorted(levels, key=lambda z: -z[0]):
 
 # strefa $alomon
 s.append(f'<rect x="{X0}" y="{py(57675):.1f}" width="{X1-X0}" height="{py(57025)-py(57675):.1f}" fill="#22c55e" opacity="0.10"/>')
-s.append(f'<text x="{X0+8}" y="{py(57025)-4:.1f}" fill="#4ade80" font-size="12">strefa $alomon 57 025–57 675 (Fibo 0,618–0,707)</text>')
+s.append(f'<text x="{x(n)+4:.1f}" y="{py(57025)-4:.1f}" fill="#4ade80" font-size="12">$alomon 57 025–57 675</text>')
 # triangle fill + lines (both), extended to apex
 ia = apex
 pts = f"{x(iA):.1f},{py(lower(iA)):.1f} {x(ia):.1f},{py(lower(ia)):.1f} {x(iC):.1f},{py(upper(iC)):.1f} {x(iA):.1f},{py(upper(iA)):.1f}"
@@ -100,7 +100,7 @@ for i in range(0, N, 6):
 
 now = datetime.datetime.fromtimestamp(t[-1], PL)
 s.append(f'<text x="{X0}" y="{Y0-22}" fill="#e2e8f0" font-size="20" font-weight="800">BTC/USDC · OKX · 4h: trójkąt symetryczny</text>')
-s.append(f'<text x="{X0+470}" y="{Y0-22}" fill="#94a3b8" font-size="13">teraz {f(lp)} · dolna linia ~{f(Lnow)} · górna ~{f(Unow)} · czas PL, {now.strftime("%d.%m %H:%M")}</text>')
+s.append(f'<text x="{X0+450}" y="{Y0-22}" fill="#94a3b8" font-size="12">teraz {f(lp)} · dolna linia ~{f(Lnow)} · górna ~{f(Unow)} · czas PL, ostatnia świeca od {now.strftime("%d.%m %H:%M")}</text>')
 
 defs = ('<defs><marker id="ag" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#22c55e"/></marker>'
         '<marker id="ar" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ef4444"/></marker></defs>')
