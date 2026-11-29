@@ -74,6 +74,9 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   wariant niedźwiedzi: (3) ~40,5–44 tys. ok. I–II 2027, (4) ~52–54 tys. ok. IV–V 2027,
   (5)/(c) strefa **41 748 (100%) – 35 054 (123,6%)** ok. VIII–IX 2027 (POD likwidacją BTC 36 191!);
   wariant byczy: c do ~95–100 tys. Opór 61–63 tys. (zielona linia MCO ~62,7–63 tys.).
+  MCO „levels to watch” (28.11): opór od 65 995 (tylko po wybiciu nad 62 100); 62 100 = pierwszy test (odrzucony);
+  **57 250 (dołek 25.11) = kluczowy poziom w dół → pęknięcie otwiera drogę do ~44 000**; realized 52 993.
+  Alarm BTC 57 200 ≈ ETH ~1 550 → decyzja o ETH od razu, nie czekać na odbicie.
   Plan: redukcja 25% przy ~66 tys. + 25% przy ~69,3 tys. (ETH ~1 900 i ~1 980–2 000), odkup drabinką niżej;
   zwolniony margin dołożyć z powrotem, żeby likwidacja BTC była < ~30 tys.
 - Moje szacunki: BTC < 50 tys. ~40–50%, < 45 tys. ~25–30%, < 40 tys. ~10–15%; ETH < 1 000 ~10–15%.
