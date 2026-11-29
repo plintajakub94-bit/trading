@@ -88,6 +88,11 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   Alarm BTC 57 200 ≈ ETH ~1 550 → decyzja o ETH od razu, nie czekać na odbicie.
   Plan: redukcja 25% przy ~66 tys. + 25% przy ~69,3 tys. (ETH ~1 900 i ~1 980–2 000), odkup drabinką niżej;
   zwolniony margin dołożyć z powrotem, żeby likwidacja BTC była < ~30 tys.
+- Benjamin Cowen „Ethereum: Dubious Speculation” (28.11.2026): ETH/BTC krwawi przy zacieśnianiu; odbicie ETH/BTC
+  ok. poł.–koniec XII do początku 2027, potem znowu w dół. ETH spada szybciej niż BTC. „Okno słabości” ETH jeszcze
+  4–6 tyg. (do ~poł. I 2027), potem trudno być niedźwiedziem, bessa się kończy. Pytanie: niższy dołek (2018) czy
+  wyższy dołek (2022) wobec dołka 1 505 z VI. Spadek ETH od ATH ~67%; −75% ≈ okolice dołka XI 2022 (~1 100–1 240)
+  = przy likwidacji ETH 1 177! Długoterminowo BTC bezpieczniejszy niż ETH.
 - Moje szacunki: BTC < 50 tys. ~40–50%, < 45 tys. ~25–30%, < 40 tys. ~10–15%; ETH < 1 000 ~10–15%.
 
 ## Bezpieczeństwo / prywatność
