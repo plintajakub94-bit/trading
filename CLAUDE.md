@@ -93,6 +93,12 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   4–6 tyg. (do ~poł. I 2027), potem trudno być niedźwiedziem, bessa się kończy. Pytanie: niższy dołek (2018) czy
   wyższy dołek (2022) wobec dołka 1 505 z VI. Spadek ETH od ATH ~67%; −75% ≈ okolice dołka XI 2022 (~1 100–1 240)
   = przy likwidacji ETH 1 177! Długoterminowo BTC bezpieczniejszy niż ETH.
+- Cowen „Bitcoin: Dubious Speculation” (XI 2026): wzorzec jak 2018 – dołek II, dołek lato, teraz „w drodze do dołka IV kw.”.
+  Oczekiwany spadek od ATH 67–74% (= ~41,6k–32,8k; −71% ≈ 36,6k = LIKWIDACJA BTC!). Analogia podwyżki stóp: średnio −32%
+  od dnia podwyżki (koniec IX, ~82–84k) → ~55–57k; dno średnio ~dzień 80–81 (teraz 72) → ok. 7–9 XII.
+  FOMC 9.12.2026 (spodziewana podwyżka) = możliwa kapitulacja jak XII 2018 („dno na szczycie jastrzębiości”).
+  Metale: niższe dołki, tydzień odbicia, potem niżej. Okno słabości do ~poł. I 2027; jeśli nie będzie niżej do tego
+  czasu – raczej nie przez 8–10 mies. Bessa 59 tyg. (jak 2014) – w normie. Lekceważy dywergencje RSI/MACD.
 - Moje szacunki: BTC < 50 tys. ~40–50%, < 45 tys. ~25–30%, < 40 tys. ~10–15%; ETH < 1 000 ~10–15%.
 
 ## Bezpieczeństwo / prywatność
