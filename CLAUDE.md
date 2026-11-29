@@ -20,7 +20,11 @@ Sprawdzaj świeże dane, nie z pamięci:
 3. **Struktura**: wyższe/niższe dołki i szczyty, aktualne linie trendu (obie), trójkąty/kanały, Fibo.
 4. **Wolumen** przy wybiciach; świece zamknięcia (4h / dzień 01:00 PL / tydzień pon. 01:00 PL).
 5. **Funding** (OKX + Binance), Fear & Greed, ETF, wieloryby, USDT.D, ETH/BTC, NQ, VIX, DXY.
-6. **Pozycje użytkownika**: zapas do likwidacji BTC i ETH, które zlecenia są blisko.
+6. **Mapa / heatmapa likwidacji** (ZAWSZE): CoinGlass 1 tydz. + 24h (Binance), gdzie są klastry shortów nad ceną
+   i longów pod ceną, ile mln $. To modele szacunkowe – podawać jako „magnes”, nie pewnik.
+   Stan 28.11: shorty ~60,4–60,7k (24h), 61k (~536 mln $ intensywności), 62,2–62,5k i 64k (tydz.);
+   longi ~57k; 24h Binance: ~349 mln $ shortów nad vs ~295 mln $ longów pod.
+7. **Pozycje użytkownika**: zapas do likwidacji BTC i ETH, które zlecenia są blisko.
 Odczyty z 29.11.2026 ~08:00 PL: RSI BTC 4h 43,6 · 1D 26,6 · 1W 34,1 | ETH 4h 42,2 · 1D 27,9 · 1W 33,3.
 RSI 1D przy dołku 21.11: BTC 17,4, ETH 19,2.
 
