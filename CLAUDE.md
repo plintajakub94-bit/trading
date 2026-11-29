@@ -11,6 +11,19 @@ Odpowiadaj zawsze po polsku. Czas: polski (UTC+1).
 - Skrypty do wykresów: `charts/` (raport dzienny, strefy BTC/ETH, trójkąt 4h).
 - W TradingView na koncie użytkownika jest wskaźnik Pine „BTC trójkąt 4h (29.11)” (`charts/trojkat_btc.pine`).
 
+## Checklista przy KAŻDEJ ocenie rynku / rysowaniu (BTC i ETH)
+Sprawdzaj świeże dane, nie z pamięci:
+1. **RSI 14 (Wilder) na 4h / 1D / 1W**, z oceną: <30 wyprzedanie, >70 wykupienie.
+   Szukaj dywergencji: cena niżej, RSI wyżej = byczo, i odwrotnie.
+   Skrypt: `charts/rsi.py`. Odniesienia: dna 2018/2022 miały RSI 1W ~25–30.
+2. **Średnie tygodniowe**: 50W / 100W / 200W / 300W (BITSTAMP:BTCUSD, długa historia). Średnie dzienne 50D / 200D.
+3. **Struktura**: wyższe/niższe dołki i szczyty, aktualne linie trendu (obie), trójkąty/kanały, Fibo.
+4. **Wolumen** przy wybiciach; świece zamknięcia (4h / dzień 01:00 PL / tydzień pon. 01:00 PL).
+5. **Funding** (OKX + Binance), Fear & Greed, ETF, wieloryby, USDT.D, ETH/BTC, NQ, VIX, DXY.
+6. **Pozycje użytkownika**: zapas do likwidacji BTC i ETH, które zlecenia są blisko.
+Odczyty z 29.11.2026 ~08:00 PL: RSI BTC 4h 43,6 · 1D 26,6 · 1W 34,1 | ETH 4h 42,2 · 1D 27,9 · 1W 33,3.
+RSI 1D przy dołku 21.11: BTC 17,4, ETH 19,2.
+
 ## Format raportu dziennego (obrazek)
 Fear & Greed, RSI 4h/1D/1W z oceną, kupowanie spot, ETF (dni napływów/odpływów), wieloryby,
 funding (zawsze, z oceną pozytywny/negatywny, też Binance), USDT.D, ETH/BTC, Nasdaq (NQ), VIX, DXY,
