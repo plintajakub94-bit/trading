@@ -68,6 +68,10 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 - Cena pod kosztem prądu kopania (~61 tys.), kapitulacja górników.
 - 500 dni do halvingu (11.04.2028) – historycznie strefa dna (2015, 2018, 2022), potem jeszcze 3–17% w dół.
 - Afera WLFI/USD1 (28.11): depeg USD1 do 0,94; obserwować.
+- MCO Global (29.11): realized price 52 993 – w tej bessie 0 zamknięć dziennych pod nią (wcześniej 4–10 mies. pod).
+  ETF listopad −5,8 mld $ (rekord; poprzednie rekordy ≈ lokalne dołki). 418 dni od ATH (124 723 zamknięcie).
+  Elliott MCO: najpierw odbicie (fala (2)) do ~66–73,5 tys. (Fibo 38,2–61,8%, linia ~70 760);
+  wariant niedźwiedzi: (3) ~40,5–44 tys. ok. I–II 2027, (4) ~54,5 tys., potem niżej; wariant byczy: c do ~95–100 tys.
 - Moje szacunki: BTC < 50 tys. ~40–50%, < 45 tys. ~25–30%, < 40 tys. ~10–15%; ETH < 1 000 ~10–15%.
 
 ## Bezpieczeństwo / prywatność
