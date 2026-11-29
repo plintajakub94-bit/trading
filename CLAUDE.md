@@ -26,6 +26,8 @@ Sprawdzaj świeże dane, nie z pamięci:
    longi ~57k; 24h Binance: ~349 mln $ shortów nad vs ~295 mln $ longów pod.
    Użytkownik (dłuższy interwał mapy, 1M/3M): nad 62k do ~75k DUŻO więcej płynności niż pod ceną.
    Nie mam podglądu mapy na żywo – prosić o zrzut CoinGlass z widocznym interwałem.
+   Darmowe dane: `python3 charts/dane.py` (funding/OI/long-short z OKX, Fear & Greed z alternative.me).
+   Binance API zablokowane (lokalizacja serwera). CoinGlass: klucz zapisany, ale brak planu API („Upgrade plan”).
 7. **Pozycje użytkownika**: zapas do likwidacji BTC i ETH, które zlecenia są blisko.
 Odczyty z 29.11.2026 ~08:00 PL: RSI BTC 4h 43,6 · 1D 26,6 · 1W 34,1 | ETH 4h 42,2 · 1D 27,9 · 1W 33,3.
 RSI 1D przy dołku 21.11: BTC 17,4, ETH 19,2.
