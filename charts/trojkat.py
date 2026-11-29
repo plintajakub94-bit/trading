@@ -40,6 +40,7 @@ levels = [
     (66800, "#22c55e", "66–67k: likwidacje shortów"),
     (64534, "#86efac", "64 534: szczyt 23.11"),
     (62149, "#86efac", "62 149: potwierdzenie wybicia w górę"),
+    (60666, "#fbbf24", "60 666: Fibo 0,5 $alomon (opór)"),
     (58733, "#fca5a5", "58 733: dołek 27.11, pęknięcie = 🔴"),
     (57224, "#f87171", "57 224 / 57 250: dołek 25.11 = kluczowy poziom MCO"),
     (58199, "#fb923c", "58 199: dzisiejszy knot (29.11)"),
