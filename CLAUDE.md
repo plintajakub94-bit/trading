@@ -56,6 +56,7 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 - ATH 126 196 (−70% = 37 859, −75% = 31 549).
 - Średnie tygodniowe (29.11): 50W ~73 830 · 100W ~88 010 · **200W ~68 350 (opór)** · **300W ~57 830 (wsparcie, rośnie ~50 $/tydz.)**.
 - Strefa konfluencji **57,8–59,5 tys.**: 300W SMA, dołek bessy 57 773, Fibo 0,618 cyklu 57 770, dolna linia trójkąta, dół kanału log od 2017.
+- **Balanced price ~38 750** (CoinGlass 20.11.2026; realized − transfer price; historycznie dna dotykały lub zbliżały się) – tylko ~7% nad likwidacją BTC 36 191!
 - Realized price ~53 200–53 500 · CVDD ~47 450 · Fibo 0,65 ~54 230 · 0,786 ~39 170.
 - Ext. fali C: 0,618 ~45 100, 100% ~40 030. FVG 1T 44–47 tys.
 - Dołki: 55 090 (21.11), 57 224 (25.11), 58 733 (27.11) – wyższe dołki.
