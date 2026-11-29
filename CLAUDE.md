@@ -24,6 +24,8 @@ Sprawdzaj świeże dane, nie z pamięci:
    i longów pod ceną, ile mln $. To modele szacunkowe – podawać jako „magnes”, nie pewnik.
    Stan 28.11: shorty ~60,4–60,7k (24h), 61k (~536 mln $ intensywności), 62,2–62,5k i 64k (tydz.);
    longi ~57k; 24h Binance: ~349 mln $ shortów nad vs ~295 mln $ longów pod.
+   Użytkownik (dłuższy interwał mapy, 1M/3M): nad 62k do ~75k DUŻO więcej płynności niż pod ceną.
+   Nie mam podglądu mapy na żywo – prosić o zrzut CoinGlass z widocznym interwałem.
 7. **Pozycje użytkownika**: zapas do likwidacji BTC i ETH, które zlecenia są blisko.
 Odczyty z 29.11.2026 ~08:00 PL: RSI BTC 4h 43,6 · 1D 26,6 · 1W 34,1 | ETH 4h 42,2 · 1D 27,9 · 1W 33,3.
 RSI 1D przy dołku 21.11: BTC 17,4, ETH 19,2.
