@@ -41,7 +41,8 @@ levels = [
     (64534, "#86efac", "64 534: szczyt 23.11"),
     (62149, "#86efac", "62 149: potwierdzenie wybicia w górę"),
     (58733, "#fca5a5", "58 733: dołek 27.11, pęknięcie = 🔴"),
-    (57224, "#f87171", "57 224: dołek 25.11 (cel Groka 57k)"),
+    (57224, "#f87171", "57 224 / 57 250: dołek 25.11 = kluczowy poziom MCO"),
+    (58199, "#fb923c", "58 199: dzisiejszy knot (29.11)"),
     (55090, "#ef4444", "55 090: dołek 21.11 (cel 55k)"),
     (54000, "#38bdf8", "◀ Twoje 1. zlecenie 54 000"),
     (53000, "#38bdf8", "◀ zlecenie 53 000"),
@@ -53,6 +54,9 @@ for v, col, lab in sorted(levels, key=lambda z: -z[0]):
     yy = max(py(v) + 4, lasty + 17); lasty = yy
     s.append(f'<text x="{X1+12}" y="{yy:.1f}" fill="{col}" font-size="13" font-weight="600">{lab}</text>')
 
+# strefa $alomon
+s.append(f'<rect x="{X0}" y="{py(57675):.1f}" width="{X1-X0}" height="{py(57025)-py(57675):.1f}" fill="#22c55e" opacity="0.10"/>')
+s.append(f'<text x="{X0+8}" y="{py(57025)-4:.1f}" fill="#4ade80" font-size="12">strefa $alomon 57 025–57 675 (Fibo 0,618–0,707)</text>')
 # triangle fill + lines (both), extended to apex
 ia = apex
 pts = f"{x(iA):.1f},{py(lower(iA)):.1f} {x(ia):.1f},{py(lower(ia)):.1f} {x(iC):.1f},{py(upper(iC)):.1f} {x(iA):.1f},{py(upper(iA)):.1f}"
