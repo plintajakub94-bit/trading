@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0b1220;color:#e2e8f0;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;width:1200px;padding:28px}
+h1{font-size:26px;font-weight:800;letter-spacing:-.3px}
+.sub{color:#8193ab;font-size:14px;margin-top:4px}
+.top{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:18px}
+.verdict{background:#1e293b;border:1px solid #334155;border-radius:12px;padding:10px 16px;text-align:right}
+.verdict b{font-size:18px;color:#86efac}
+.card{background:#111a2b;border:1px solid #1f2a3a;border-radius:14px;padding:16px 18px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+h2{font-size:15px;color:#94a3b8;text-transform:uppercase;letter-spacing:.6px;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+td,th{padding:7px 8px;border-bottom:1px solid #1f2a3a;text-align:left;vertical-align:top}
+th{color:#6b7a90;font-weight:600;font-size:12.5px;text-transform:uppercase}
+td.num{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.g{color:#22c55e}.r{color:#ef4444}.y{color:#fbbf24}
+.pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap}
+.pg{background:#14532d;color:#86efac}.pr{background:#7f1d1d;color:#fca5a5}.py{background:#713f12;color:#fde68a}.pn{background:#334155;color:#cbd5e1}
+.action{background:#0f2a1c;border:1px solid #166534;border-radius:12px;padding:14px 18px;font-size:14.5px;line-height:1.55}
+.action b{color:#86efac}
+.foot{color:#5b6b82;font-size:11.5px;margin-top:10px}
+.score{font-size:34px;font-weight:800;color:#86efac}
+</style></head><body>
+
+<div class="top">
+  <div><h1>📊 Raport rynku: BTC i ETH</h1>
+  <div class="sub">wtorek 24.11.2026 · rano (czas PL) · TradingView (OKX/CME), alternative.me, Farside/CoinShares, CoinGlass</div></div>
+  <div class="verdict"><div class="sub">OCENA DNIA</div><span class="score" style="color:#fbbf24">0</span> <b style="color:#fde68a">🟡 Konsolidacja: krypto słabsze od akcji</b></div>
+</div>
+
+<div class="card">{{CHART}}</div>
+
+<div class="grid">
+ <div class="card">
+  <h2>1 · Wczoraj (23.11) i dziś</h2>
+  <table>
+   <tr><th></th><th>Otw.</th><th>Szczyt</th><th>Dołek</th><th>Zamkn./teraz</th></tr>
+   <tr><td><b>BTC 23.11</b></td><td class="num">61 197</td><td class="num r">64 534</td><td class="num">60 300</td><td class="num">61 197</td></tr>
+   <tr><td><b>BTC dziś</b></td><td class="num">61 191</td><td class="num">61 605</td><td class="num r">59 378</td><td class="num">60 451</td></tr>
+   <tr><td><b>ETH dziś</b></td><td class="num">—</td><td class="num">1 720</td><td class="num r">1 669</td><td class="num">1 699</td></tr>
+  </table>
+  <div class="foot">23.11: Nasdaq +6%, Nvidia +29%, a BTC wybił do 64 534 i oddał wszystko. Świeca doji z długim górnym knotem przy oporze 64 000. Krypto nie poszło za akcjami.</div>
+ </div>
+
+ <div class="card">
+  <h2>2 · Cena, RSI, Twoje pozycje</h2>
+  <table>
+   <tr><th></th><th>Cena</th><th>RSI 4h / 1D / 1W</th><th>Zapas do likw.</th></tr>
+   <tr><td><b>BTC</b></td><td class="num">60 451</td><td class="num">46 / <span class="g">26</span> / 35</td><td class="num g">33% <span class="sub">(40 621)</span></td></tr>
+   <tr><td><b>ETH</b></td><td class="num">1 699</td><td class="num">47 / <span class="g">29</span> / 34</td><td class="num g">31% <span class="sub">(1 177)</span></td></tr>
+  </table>
+  <div class="foot">Średnie: BTC 71 099 · ETH 1 896. Zlecenia: BTC 0,0881 @ 54 000 i 0,0933 @ 51 000 (po wypełnieniu średnia ~65 860).</div>
+ </div>
+</div>
+
+<div class="card">
+ <h2>3 · Sentyment, przepływy, makro</h2>
+ <table>
+  <tr><th>Wskaźnik</th><th>Wartość</th><th>Co to znaczy</th><th>Sygnał</th></tr>
+  <tr><td><b>Fear &amp; Greed</b></td><td class="num">~10–15</td><td>skrajny strach (ostatni odczyt 23.11, brak świeżego)</td><td><span class="pill pg">🟢 kontrsygnał</span></td></tr>
+  <tr><td><b>Funding</b></td><td class="num">~0,000–0,005%</td><td>neutralny, w sobotę ujemny na Binance (pierwszy raz od czerwca)</td><td><span class="pill pg">🟢 brak euforii</span></td></tr>
+  <tr><td><b>ETF BTC (USA)</b></td><td class="num r">−1,79 mld $</td><td>ostatni pełny tydzień (3. największy odpływ). Brak danych za 23.11</td><td><span class="pill pr">🔴 negatywnie</span></td></tr>
+  <tr><td><b>Wieloryby</b></td><td class="num g">akumulacja</td><td>+2,5% w 30 dni. Abraxas wypłacił ~17,6 tys. BTC po ~59,2 tys.</td><td><span class="pill pg">🟢</span></td></tr>
+  <tr><td><b>Kapitulacja</b></td><td class="num">SOPR 0,988</td><td>11,3 mld $ strat zrealizowanych w 7 dni (CryptoQuant)</td><td><span class="pill pg">🟢 strefa dna</span></td></tr>
+  <tr><td><b>Nasdaq (NQ)</b></td><td class="num g">26 901</td><td>wczoraj +6%, dziś +0,3%. Nad 26 000 (dawne wsparcie odzyskane)</td><td><span class="pill pg">🟢 silny</span></td></tr>
+  <tr><td><b>VIX</b></td><td class="num g">26,6</td><td>strach spada z ~36–40 do ~27</td><td><span class="pill pg">🟢</span></td></tr>
+  <tr><td><b>USDT.D</b></td><td class="num">~8,7%</td><td>po odrzuceniu 9,19% (21.11). Brak świeżego odczytu</td><td><span class="pill pn">—</span></td></tr>
+  <tr><td><b>BTC vs akcje</b></td><td class="num r">słabość</td><td>akcje +6%, BTC 0%: sprzedaż na odbiciu (kupujący z 62–65 tys. wychodzą „na zero”)</td><td><span class="pill pr">🔴 ostrzeżenie</span></td></tr>
+  <tr><td><b>Trend</b></td><td class="num">pod MA200W</td><td>BTC pod średnią 200-tygodniową (~68 tys.), niższe szczyty</td><td><span class="pill pr">🔴 spadkowy</span></td></tr>
+ </table>
+</div>
+
+<div class="grid">
+ <div class="card">
+  <h2>4 · Ten tydzień</h2>
+  <table>
+   <tr><td>🔴 <b>śr. 25.11, 14:30</b>: Core PCE (prog. 0,3% m/m, PCE r/r 3,6%→3,8%) + PKB</td></tr>
+   <tr><td>czw. 26.11: Święto Dziękczynienia, giełda USA zamknięta · pt. krótka sesja</td></tr>
+   <tr><td>🟢 nad <b>62 700 → 66 000–66 800</b>: likwidacje shortów (wieloryb 1 500 BTC)</td></tr>
+   <tr><td>🔴 pod <b>58 646</b> (4h): wraca scenariusz 52–54 tys. · 🟢 nad <b>64 000</b> (dzień): potwierdzenie odbicia</td></tr>
+  </table>
+ </div>
+ <div class="card">
+  <h2>5 · Co robisz</h2>
+  <div class="action">
+   <b>Dziś (przed PCE):</b> depozyt ETH +1 500 USDC (likw. ~1 090), rezerwa jako USDC na OKX.<br>
+   <b>Zlecenia:</b> ETH „Tylko redukcja” 1 940 · BTC 54 000 / 51 000 stoją (po wypełnieniu +1 190 USDC depozytu).<br>
+   <b>Środa 14:30:</b> nie klikasz po rynku.<br>
+   <b>Bezpiecznik:</b> tydzień pod 47 500 (BTC) / 1 550 (ETH) → zmniejszasz, nie dokładasz.
+  </div>
+ </div>
+</div>
+<div class="foot">To nie jest porada inwestycyjna. Ocena dnia (−10…+10) i prawdopodobieństwa to moja interpretacja. Fear &amp; Greed, ETF, funding i on-chain pochodzą ze źródeł publicznych (opóźnienie do ~1 dnia, źródła się różnią).</div>
+</body></html>

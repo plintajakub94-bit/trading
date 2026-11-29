@@ -1,0 +1,63 @@
+# Notatki tradingowe: kontekst i zasady (aktualizacja 29.11.2026)
+
+Odpowiadaj zawsze po polsku. Czas: polski (UTC+1).
+
+## Zasady rysowania
+- BTC rysuj na **OKX:BTCUSDC**, ETH na **OKX:ETHUSDC**.
+- Zawsze rysuj **obie linie** trendu/kanału/trójkąta (górną i dolną), przedłużone w prawo (projekcja).
+- Poziomy podpisuj po prawej stronie, bez nakładania się etykiet.
+- Zaznacz zlecenia użytkownika i jego cenę likwidacji.
+- Ciemny motyw, wykres jako obrazek PNG (Playwright, deviceScaleFactor 2).
+- Skrypty do wykresów: `charts/` (raport dzienny, strefy BTC/ETH, trójkąt 4h).
+- W TradingView na koncie użytkownika jest wskaźnik Pine „BTC trójkąt 4h (29.11)” (`charts/trojkat_btc.pine`).
+
+## Format raportu dziennego (obrazek)
+Fear & Greed, RSI 4h/1D/1W z oceną, kupowanie spot, ETF (dni napływów/odpływów), wieloryby,
+funding (zawsze, z oceną pozytywny/negatywny, też Binance), USDT.D, ETH/BTC, Nasdaq (NQ), VIX, DXY,
+MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10…+10.
+
+## Pozycje użytkownika (OKX, isolated margin), stan 25–28.11.2026
+- **BTC**: 0,4637 BTC @ 71 098,7, dźwignia 4x, margin 16 304 USDC, likwidacja **36 191**.
+  - Każde +1 000 USDC depozytu obniża likwidację o ~2 170.
+  - Drabinka zleceń kupna (wartość w USDC): 54k 1 398,6 · 53k 1 298,5 · 52k 1 248 · 51k 1 147,5 · 50k 1 100 ·
+    49k 999,6 · 48k 945,6 · 47k 897,7 · 46k 897 · 45k 846 (razem ~0,2167 BTC).
+    Po wypełnieniu wszystkich: średnia ~64 330, likwidacja ~36 700.
+- **ETH**: 17,832 ETH @ 1 895,79, 5x, margin 12 970 USDC, likwidacja **1 177** (najsłabsze ogniwo).
+  - Każde +1 000 USDC obniża likwidację tylko o ~56,5.
+  - Zamknięcie 30% (z ponownym dołożeniem marginu) → likwidacja ~970; zamknięcie 50% → ~690.
+- Wzór (kalibrowany do OKX): likw ≈ (ilość·średnia − margin) / (ilość·0,993).
+- Zrealizowana strata dotąd: BTC −2 057,62, ETH −688,15 USDC (razem ~−2 746 USDC ≈ 11 tys. zł).
+- Rezerwa ~40 tys. zł. Cel: hossa / spłata hipoteki. Boi się scenariusza BTC < 40 tys.
+- Plan: alarm ETH 1 550 → +2 000 USDC depozytu; ETH 1 400 → zamknąć 50%.
+  Bezpiecznik: tydzień BTC pod ~44 tys. → zmniejszać, nie dokładać. Zamykać przez „Zamknij”/„Tylko redukcja”.
+
+## Kluczowe poziomy BTC
+- ATH 126 196 (−70% = 37 859, −75% = 31 549).
+- Średnie tygodniowe (29.11): 50W ~73 830 · 100W ~88 010 · **200W ~68 350 (opór)** · **300W ~57 830 (wsparcie, rośnie ~50 $/tydz.)**.
+- Strefa konfluencji **57,8–59,5 tys.**: 300W SMA, dołek bessy 57 773, Fibo 0,618 cyklu 57 770, dolna linia trójkąta, dół kanału log od 2017.
+- Realized price ~53 200–53 500 · CVDD ~47 450 · Fibo 0,65 ~54 230 · 0,786 ~39 170.
+- Ext. fali C: 0,618 ~45 100, 100% ~40 030. FVG 1T 44–47 tys.
+- Dołki: 55 090 (21.11), 57 224 (25.11), 58 733 (27.11) – wyższe dołki.
+- Szczyty: 64 534 (23.11), 62 149 (27.11) – niższe szczyty.
+- **Trójkąt 4h**: dolna linia przez 55 090 (21.11 01:00 PL) i 57 224 (25.11 09:00 PL), +~490 $/dzień;
+  górna przez 64 534 (23.11 09:00 PL) i 62 149 (27.11 09:00 PL), −~620 $/dzień; wierzchołek ~30.11 23:00 PL.
+- Opory: 62 700 i 66–67 tys. (likwidacje shortów).
+
+## Kluczowe poziomy ETH
+- Realized price ~2 300. Trójkąt 1 555–2 400; opory 1 930–1 950, 2 250.
+- Linia 5-letnia ~1 575; dołki 1 505,8 (06.2026), 1 535,55 (21.11).
+- Słaba strefa pod 1 385 do ~1 080; dalej ~1 000 i 880 (dołek 2022); 100% fali C ~850.
+- ETH/BTC ~0,028: wsparcie 0,0272; byczo nad 0,029–0,032; niedźwiedzio pod 0,0255.
+
+## Kontekst cyklu (29.11.2026)
+- Tylko ~45% podaży BTC na plusie (jak przy FTX 2022); LTH-SOPR ~0,65 (kapitulacja).
+- Wieloryby 1k–10k BTC: +121 tys. BTC w IV kw. 2026.
+- Cena pod kosztem prądu kopania (~61 tys.), kapitulacja górników.
+- 500 dni do halvingu (11.04.2028) – historycznie strefa dna (2015, 2018, 2022), potem jeszcze 3–17% w dół.
+- Afera WLFI/USD1 (28.11): depeg USD1 do 0,94; obserwować.
+- Moje szacunki: BTC < 50 tys. ~40–50%, < 45 tys. ~25–30%, < 40 tys. ~10–15%; ETH < 1 000 ~10–15%.
+
+## Bezpieczeństwo / prywatność
+- Nie ujawniać danych osobowych użytkownika w zewnętrznych usługach.
+- Nie używać forka pueschel88/Tradingview-MCP ani pakietu npm „tradingview-mcp”.
+- Apify (scraping X) tylko za wyraźną zgodą użytkownika.

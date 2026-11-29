@@ -1,0 +1,20 @@
+//@version=6
+indicator("BTC trójkąt 4h (29.11)", overlay = true, max_lines_count = 50, max_labels_count = 50)
+tA = 1795233600000, pA = 55090.0     // dołek 21.11
+tB = 1795608000000, pB = 57224.4     // dołek 25.11
+tC = 1795435200000, pC = 64533.9     // szczyt 23.11
+tD = 1795766400000, pD = 62149.3     // szczyt 27.11
+hl(float p, color c, string txt) =>
+    line.new(bar_index, p, bar_index + 1, p, extend = extend.both, color = color.new(c, 30), style = line.style_dashed, width = 1)
+    label.new(bar_index + 8, p, txt, style = label.style_none, textcolor = c, size = size.small)
+if barstate.islast
+    line.new(tA, pA, tB, pB, xloc = xloc.bar_time, extend = extend.right, color = color.rgb(34, 197, 94), width = 2)
+    line.new(tC, pC, tD, pD, xloc = xloc.bar_time, extend = extend.right, color = color.rgb(239, 68, 68), width = 2)
+    hl(66800, color.rgb(34, 197, 94), "66–67k likwidacje shortów")
+    hl(64534, color.rgb(134, 239, 172), "64 534 szczyt 23.11")
+    hl(62149, color.rgb(134, 239, 172), "62 149 potwierdzenie w górę")
+    hl(58733, color.rgb(252, 165, 165), "58 733 pęknięcie = sygnał w dół")
+    hl(57224, color.rgb(248, 113, 113), "57 224 dołek 25.11")
+    hl(55090, color.rgb(239, 68, 68), "55 090 dołek 21.11")
+    hl(54000, color.rgb(56, 189, 248), "zlecenie 54 000")
+    hl(53000, color.rgb(56, 189, 248), "zlecenie 53 000")
