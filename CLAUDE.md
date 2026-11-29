@@ -71,7 +71,11 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 - MCO Global (29.11): realized price 52 993 – w tej bessie 0 zamknięć dziennych pod nią (wcześniej 4–10 mies. pod).
   ETF listopad −5,8 mld $ (rekord; poprzednie rekordy ≈ lokalne dołki). 418 dni od ATH (124 723 zamknięcie).
   Elliott MCO: najpierw odbicie (fala (2)) do ~66–73,5 tys. (Fibo 38,2–61,8%, linia ~70 760);
-  wariant niedźwiedzi: (3) ~40,5–44 tys. ok. I–II 2027, (4) ~54,5 tys., potem niżej; wariant byczy: c do ~95–100 tys.
+  wariant niedźwiedzi: (3) ~40,5–44 tys. ok. I–II 2027, (4) ~52–54 tys. ok. IV–V 2027,
+  (5)/(c) strefa **41 748 (100%) – 35 054 (123,6%)** ok. VIII–IX 2027 (POD likwidacją BTC 36 191!);
+  wariant byczy: c do ~95–100 tys. Opór 61–63 tys. (zielona linia MCO ~62,7–63 tys.).
+  Plan: redukcja 25% przy ~66 tys. + 25% przy ~69,3 tys. (ETH ~1 900 i ~1 980–2 000), odkup drabinką niżej;
+  zwolniony margin dołożyć z powrotem, żeby likwidacja BTC była < ~30 tys.
 - Moje szacunki: BTC < 50 tys. ~40–50%, < 45 tys. ~25–30%, < 40 tys. ~10–15%; ETH < 1 000 ~10–15%.
 
 ## Bezpieczeństwo / prywatność
