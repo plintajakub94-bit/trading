@@ -45,7 +45,9 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
     Po wypełnieniu wszystkich: średnia ~64 330, likwidacja ~36 700.
 - **ETH**: 17,832 ETH @ 1 895,79, 5x, margin 12 970 USDC, likwidacja **1 177** (najsłabsze ogniwo).
   - **30.11 ~13:00 zamknięte 25% (~4,46 ETH) przy ~1 652** → zostaje ~13,37 ETH, strata ~1 085 USDC.
-    Po dołożeniu zwolnionego marginu (~2 150 USDC) likwidacja ~1 015 (bez dołożenia nadal ~1 177). Czekam na zrzut z OKX.
+    Dołożone 1 400 USDC (reszta wolnego USDC zamrożona przez 10 zleceń drabinki BTC, ~2 700 USDC).
+    **Stan 30.11 13:10: ~13,37 ETH @ 1 895,79, margin ~11 115 USDC, likwidacja 1 073.**
+    Kolejne +1 000 USDC ≈ −75 $ likwidacji. BTC: margin 16 283,65, likwidacja 36 235,5 (funding zjada margin).
   - Każde +1 000 USDC obniża likwidację tylko o ~56,5.
   - Zamknięcie 30% (z ponownym dołożeniem marginu) → likwidacja ~970; zamknięcie 50% → ~690.
 - Wzór (kalibrowany do OKX): likw ≈ (ilość·średnia − margin) / (ilość·0,993).
