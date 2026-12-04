@@ -44,6 +44,9 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   - **3–4.12 (krach „AI vs kryptografia”, BTC dołek ~50 000): wypełnione zlecenia 54/53/52/51/50 tys.** →
     ~0,4435 BTC, średnia ~66 000, **likwidacja 31 397** (4.12 rano, bez dopłat 250/zlecenie).
     Pozostałe zlecenia: 49/48/47/46/45 tys. Z dopłatą +1 250 likw. ~28,5k; po całej drabince z dopłatami ~27,5k.
+  - **4–5.12: BTC dołek 44 521 (−16% pod realized 53k). Cała drabinka 54–45k wypełniona** → ~0,541 BTC, średnia ~62 600.
+    Po dopłacie z wolnych 2 350 USDC (plan: ~700 BTC / ~1 650 ETH): **likwidacja BTC 29 700** (zrzut użytkownika).
+    Bezpiecznik: tydzień (pon. 01:00) pod ~44k → redukcja. Brandt: cel prostokąta ~42–44k, duża formacja ~25–26k.
   - Każde +1 000 USDC depozytu obniża likwidację o ~2 170.
   - Drabinka zleceń kupna (wartość w USDC): 54k 1 398,6 · 53k 1 298,5 · 52k 1 248 · 51k 1 147,5 · 50k 1 100 ·
     49k 999,6 · 48k 945,6 · 47k 897,7 · 46k 897 · 45k 846 (razem ~0,2167 BTC).
