@@ -53,6 +53,8 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
     Dołożone 1 400 USDC (reszta wolnego USDC zamrożona przez 10 zleceń drabinki BTC, ~2 700 USDC).
     **Stan 30.11 13:10: ~13,37 ETH @ 1 895,79, margin ~11 115 USDC, likwidacja 1 073.**
     Kolejne +1 000 USDC ≈ −75 $ likwidacji. BTC: margin 16 283,65, likwidacja 36 235,5 (funding zjada margin).
+    **4.12 ~23:45 dołożone ~1 300 USDC → likwidacja ETH 974** (ETH ~1 496, wsparcie Cowena 1 500).
+    Do 900 trzeba jeszcze ~1 000 USDC. Cowen: utrata 1 500 = kapitulacja do dołka cyklu (cele 1 340/1 180/1 055/955).
   - Każde +1 000 USDC obniża likwidację tylko o ~56,5.
   - Zamknięcie 30% (z ponownym dołożeniem marginu) → likwidacja ~970; zamknięcie 50% → ~690.
 - Wzór (kalibrowany do OKX): likw ≈ (ilość·średnia − margin) / (ilość·0,993).
