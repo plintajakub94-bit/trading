@@ -40,7 +40,10 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 ## Pozycje użytkownika (OKX, isolated margin), stan 25–28.11.2026
 - **BTC**: 0,4637 BTC @ 71 098,7, dźwignia 4x, margin 16 304 USDC, likwidacja **36 191**.
   - **30.11 ~16:45 zamknięte 30% (~0,139 BTC) przy ~58 730** → zostaje ~0,3246 BTC, strata ~1 725 USDC.
-    Zwolnione ~3 160 USDC; po dołożeniu do pozycji likwidacja ~26 400 (bez dołożenia nadal ~36 200). Czekam na zrzut.
+    Dołożone 2 500 USDC.
+  - **3–4.12 (krach „AI vs kryptografia”, BTC dołek ~50 000): wypełnione zlecenia 54/53/52/51/50 tys.** →
+    ~0,4435 BTC, średnia ~66 000, **likwidacja 31 397** (4.12 rano, bez dopłat 250/zlecenie).
+    Pozostałe zlecenia: 49/48/47/46/45 tys. Z dopłatą +1 250 likw. ~28,5k; po całej drabince z dopłatami ~27,5k.
   - Każde +1 000 USDC depozytu obniża likwidację o ~2 170.
   - Drabinka zleceń kupna (wartość w USDC): 54k 1 398,6 · 53k 1 298,5 · 52k 1 248 · 51k 1 147,5 · 50k 1 100 ·
     49k 999,6 · 48k 945,6 · 47k 897,7 · 46k 897 · 45k 846 (razem ~0,2167 BTC).
