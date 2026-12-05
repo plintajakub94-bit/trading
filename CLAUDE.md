@@ -123,6 +123,10 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   Alarm BTC 57 200 ≈ ETH ~1 550 → decyzja o ETH od razu, nie czekać na odbicie.
   Plan: redukcja 25% przy ~66 tys. + 25% przy ~69,3 tys. (ETH ~1 900 i ~1 980–2 000), odkup drabinką niżej;
   zwolniony margin dołożyć z powrotem, żeby likwidacja BTC była < ~30 tys.
+- **MCO aktualizacja 5.12 (1D)**: megafon a–b wybity w dół; dołek 41,6k = pomarańczowe (3) LUB białe (1).
+  Rozszerzenia: 100% 41 748 · 123,6% 35 054 · 138,2% 31 508 · 161,8% 26 417. Fibo cyklu: 50% 44 084 · 61,8% 34 485 · 78,6% 24 310 („estimate”).
+  Wariant pomarańczowy: (4) ~44–45k, (5)=c/ii ~35k ok. I 2027. Wariant biały: (2) odbicie 58 189/62 903/67 998/75 974
+  (38,2–78,6%), potem (3) ~35k, (4) ~44k, (5)=c/ii ~31,5k (ok. VII 2027), dół strefy 26,4k → cel likwidacji BTC < ~24k.
 - Benjamin Cowen „Ethereum: Dubious Speculation” (28.11.2026): ETH/BTC krwawi przy zacieśnianiu; odbicie ETH/BTC
   ok. poł.–koniec XII do początku 2027, potem znowu w dół. ETH spada szybciej niż BTC. „Okno słabości” ETH jeszcze
   4–6 tyg. (do ~poł. I 2027), potem trudno być niedźwiedziem, bessa się kończy. Pytanie: niższy dołek (2018) czy
