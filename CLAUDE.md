@@ -77,7 +77,7 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 - ATH 126 196 (−70% = 37 859, −75% = 31 549).
 - Średnie tygodniowe (29.11): 50W ~73 830 · 100W ~88 010 · **200W ~68 350 (opór)** · **300W ~57 830 (wsparcie, rośnie ~50 $/tydz.)**.
 - Strefa konfluencji **57,8–59,5 tys.**: 300W SMA, dołek bessy 57 773, Fibo 0,618 cyklu 57 770, dolna linia trójkąta, dół kanału log od 2017.
-- **Balanced price ~36 700–38 000** (Bitbo 5.12: 36 731; Crypto Rover 38k; CoinGlass 20.11: 38 750; realized − transfer price; historycznie dna dotykały lub zbliżały się) – tylko ~7% nad likwidacją BTC 36 191!
+- **Balanced price ~36 700–38 000** (Bitbo 5.12: 36 731; Crypto Rover 38k; CoinGlass 20.11: 38 750; realized − transfer price; historycznie dna dotykały lub zbliżały się; 2022 dno tuż nad nią) – ~23–30% nad likwidacją BTC 29 770 (5.12).
 - Realized price ~53 200–53 500 · CVDD ~47 450 · Fibo 0,65 ~54 230 · 0,786 ~39 170.
 - Ext. fali C: 0,618 ~45 100, 100% ~40 030. FVG 1T 44–47 tys.
 - Dołki: 55 090 (21.11), 57 224 (25.11), 58 733 (27.11) – wyższe dołki.
@@ -120,7 +120,7 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   FOMC 9.12.2026 (spodziewana podwyżka) = możliwa kapitulacja jak XII 2018 („dno na szczycie jastrzębiości”).
   Metale: niższe dołki, tydzień odbicia, potem niżej. Okno słabości do ~poł. I 2027; jeśli nie będzie niżej do tego
   czasu – raczej nie przez 8–10 mies. Bessa 59 tyg. (jak 2014) – w normie. Lekceważy dywergencje RSI/MACD.
-- Moje szacunki: BTC < 50 tys. ~40–50%, < 45 tys. ~25–30%, < 40 tys. ~10–15%; ETH < 1 000 ~10–15%.
+- Moje szacunki (5.12): balanced ~37–38k ~15–20%, BTC < 32k ~5–8%, < 30k (likw.) ~3–5%, < 20k ~1–3%; ETH < 1 000 ~10–15%.
 
 ## Bezpieczeństwo / prywatność
 - Nie ujawniać danych osobowych użytkownika w zewnętrznych usługach.
