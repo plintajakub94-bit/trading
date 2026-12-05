@@ -73,6 +73,15 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 - Dołek BTC 41 619 (5.12 noc, −21,5% pod realized 53k), ETH 1 323. Proponowane stopy „Tylko redukcja”:
   BTC 30% @38k (likw→~26,1k), kolejne 30% @34k (→~20,1k); ETH 33% @1 200 (→~859).
 
+## STRATEGIA (5.12.2026, słowa użytkownika) – PRIORYTET: PRZETRWAĆ
+- Cel od początku: uśredniać, nie łapać dołka. Błąd: uśrednianie NA DŹWIGNI (każdy zakup podnosił likwidację).
+- Uważa, że dołek jest blisko, ale możliwy jeszcze jeden zrzut; dno może trwać miesiące. Najważniejsze: NIE DAĆ SIĘ ZLIKWIDOWAĆ.
+- Zasady: likwidacja BTC < ~25k, ETH < ~850 (poza realnymi scenariuszami); żadnych nowych zakupów na dźwigni
+  podnoszących likwidację – dalsze uśrednianie tylko spot albo z pełnym depozytem; rezerwa USDC na alarmy;
+  funding przez miesiące zjada margin – sprawdzać likwidację co tydzień; przy odbiciach zmniejszać dźwignię.
+- Propozycja 5.12: BTC −20% + dołożenie zwrotu (→ ~25,9k), ETH −25% + zwrot (→ ~830), 2 370 USDC rezerwy
+  (alarmy BTC 38k / ETH 1 200). Alternatywa: limit TR 48,5k + stop TR 40,5k.
+
 ## Kluczowe poziomy BTC
 - ATH 126 196 (−70% = 37 859, −75% = 31 549).
 - Średnie tygodniowe (29.11): 50W ~73 830 · 100W ~88 010 · **200W ~68 350 (opór)** · **300W ~57 830 (wsparcie, rośnie ~50 $/tydz.)**.
