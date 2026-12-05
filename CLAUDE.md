@@ -145,6 +145,9 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   Rozszerzenia: 100% 41 748 · 123,6% 35 054 · 138,2% 31 508 · 161,8% 26 417. Fibo cyklu: 50% 44 084 · 61,8% 34 485 · 78,6% 24 310 („estimate”).
   Wariant pomarańczowy: (4) ~44–45k, (5)=c/ii ~35k ok. I 2027. Wariant biały: (2) odbicie 58 189/62 903/67 998/75 974
   (38,2–78,6%), potem (3) ~35k, (4) ~44k, (5)=c/ii ~31,5k (ok. VII 2027), dół strefy 26,4k → cel likwidacji BTC < ~24k.
+- **CST/eSTi 5.12 (1T, Murrey)**: 0/8 ultimate support 50 000 (przebite), −1/8 oversold 37 500, −2/8 extreme 25 000,
+  −3/8 12 500; 1/8 62 500, 3/8 87 500. „Global support” (żółta linia od dołków 2018/2022) + VWAP ~30k ok. przełomu 2026/27
+  – pytanie, czy tam dno. Fałszywa etykieta Satoshi (hack Arkham) 5.12 ~11:30 → knot 41 916; likwidacje 24h 3,84 mld $; F&G 6–9.
 - Benjamin Cowen „Ethereum: Dubious Speculation” (28.11.2026): ETH/BTC krwawi przy zacieśnianiu; odbicie ETH/BTC
   ok. poł.–koniec XII do początku 2027, potem znowu w dół. ETH spada szybciej niż BTC. „Okno słabości” ETH jeszcze
   4–6 tyg. (do ~poł. I 2027), potem trudno być niedźwiedziem, bessa się kończy. Pytanie: niższy dołek (2018) czy
