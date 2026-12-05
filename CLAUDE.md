@@ -73,6 +73,10 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 - Od teraz: brak zakupów na dźwigni, uśrednianie tylko spot; co tydzień kontrola likwidacji (funding);
   przy odbiciu (BTC 58–63k / ETH ~1 900+) zmniejszać pozycje lub wycofywać depozyt.
 
+- **PLAN SPOT (5.12)**: uśrednianie tylko na spocie (BTC/USDC, ETH/USDC), bez dźwigni. Podział ~70% BTC / 30% ETH.
+  Stała kwota co tydzień + dodatkowe porcje przy poziomach: BTC ~40k, ~37–38k (balanced), ~35k, ~31,5k; ETH ~1 200, ~1 000, ~880.
+  Część rezerwy (~10 tys. zł) nietykalna – nie na spot. Spot nie służy do ratowania futures.
+
 ## STAN POZYCJI 5.12.2026 10:42
 - Zamknięte ~15% BTC i ~30% ETH przy BTC ~44,6k / ETH ~1 394; cały zwrot + rezerwa 2 370 dołożone do depozytów.
 - **BTC**: ~0,4596 BTC (20 495 USDC przy 44 593), wejście **62 594,8**, margin **19 737**, likwidacja **19 789,4**, PnL −8 277.
