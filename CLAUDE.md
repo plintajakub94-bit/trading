@@ -66,6 +66,13 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 - Plan: alarm ETH 1 550 → +2 000 USDC depozytu; ETH 1 400 → zamknąć 50%.
   Bezpiecznik: tydzień BTC pod ~44 tys. → zmniejszać, nie dokładać. Zamykać przez „Zamknij”/„Tylko redukcja”.
 
+## STAN POZYCJI 5.12.2026 10:42 (zrzut OKX – źródło prawdy, NAJNOWSZY)
+- Zamknięte ~15% BTC i ~30% ETH przy BTC ~44,6k / ETH ~1 394; cały zwrot + rezerwa 2 370 dołożone do depozytów.
+- **BTC**: ~0,4596 BTC (20 495 USDC przy 44 593), wejście **62 594,8**, margin **19 737**, likwidacja **19 789,4**, PnL −8 277.
+- **ETH**: ~8,2635 ETH (11 519 USDC przy 1 394), wejście **1 882,52**, margin **8 066,79**, likwidacja **912,66**, PnL −4 036.
+- Wolne USDC: **0**. Zrealizowany PnL (OKX, łącznie): −12 318,08. Użytkownik ma jeszcze ~20 tys. zł poza giełdą.
+- BTC bezpieczny (pod całą strefą MCO 26,4k/24,3k). ETH: cel < ~850 → +1 000 USDC ≈ −122 $ likw. (do 800 ≈ 925 USDC).
+
 ## STAN POZYCJI 5.12.2026 07:46 (zrzut OKX – źródło prawdy)
 - **BTC**: 0,5407 BTC (24 089 USDC przy 44 551), wejście **62 594,8**, margin **17 861,69**, likwidacja **29 768,7**, PnL −9 755.
 - **ETH**: 11,805 ETH (16 539 USDC przy 1 401), wejście **1 882,52**, margin **10 801,31**, likwidacja **974,29**, PnL −5 684.
