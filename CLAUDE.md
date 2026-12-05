@@ -81,6 +81,11 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   funding przez miesiące zjada margin – sprawdzać likwidację co tydzień; przy odbiciach zmniejszać dźwignię.
 - Propozycja 5.12: BTC −20% + dołożenie zwrotu (→ ~25,9k), ETH −25% + zwrot (→ ~830), 2 370 USDC rezerwy
   (alarmy BTC 38k / ETH 1 200). Alternatywa: limit TR 48,5k + stop TR 40,5k.
+- PLAN 5.12 (sobota): częściowe TP/SL – BTC 0,1081 TP 48 500 / SL 40 500; ETH 2,95 TP 1 520 / SL 1 280.
+  Po wykonaniu: anulować drugie, zwrot od razu do depozytu tej pozycji. Dniówka 6.12 pod ~43k lub tydzień 7.12 pod ~44k
+  → redukcja po rynkowej. Bez wymuszonego zamykania przed FOMC 9.12 (podwyżka 0,25 wyceniona; ważne kropki/Powell) – chronią stopy.
+- Dniówka 4.12: O 52 777 H 53 559 L 41 619 C 45 443 (−13,9%), długi knot, świeca kapitulacyjna 4h 21:00 (rekord wolumenu);
+  potem wyższe dołki 43 019 / 43 939. RSI 1D 18,5, 4h 24,1 (5.12 ~09:00). Funding OKX ujemny/neutralny.
 
 ## Kluczowe poziomy BTC
 - ATH 126 196 (−70% = 37 859, −75% = 31 549).
