@@ -69,6 +69,7 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 ## STAN POZYCJI 5.12.2026 10:46 (zrzut OKX – źródło prawdy, NAJNOWSZY)
 - ETH: zamknięte kolejne ~1,65 ETH (~20%) przy ~1 390, zwrot do depozytu → **~6,611 ETH @ 1 882,52, margin 7 252,2,
   likwidacja 790,9**, PnL −3 251. BTC bez zmian: likwidacja **19 789,4**, margin 19 737.
+- 5.12 po południu nowe dołki: **BTC 40 787, ETH 1 242,5** (ok. 15:00 BTC 42 425 / ETH 1 301). Iran (Araqchi): powrót do dyplomacji warunkowo.
 - OBA CELE OSIĄGNIĘTE (BTC < 24k, ETH < 850). Wolne USDC 0; rezerwa ~20 tys. zł poza giełdą (nie dokładać bez potrzeby).
 - Od teraz: brak zakupów na dźwigni, uśrednianie tylko spot; co tydzień kontrola likwidacji (funding);
   przy odbiciu (BTC 58–63k / ETH ~1 900+) zmniejszać pozycje lub wycofywać depozyt.
