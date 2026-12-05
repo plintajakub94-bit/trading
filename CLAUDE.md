@@ -66,6 +66,13 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 - Plan: alarm ETH 1 550 → +2 000 USDC depozytu; ETH 1 400 → zamknąć 50%.
   Bezpiecznik: tydzień BTC pod ~44 tys. → zmniejszać, nie dokładać. Zamykać przez „Zamknij”/„Tylko redukcja”.
 
+## STAN POZYCJI 5.12.2026 07:46 (zrzut OKX – źródło prawdy)
+- **BTC**: 0,5407 BTC (24 089 USDC przy 44 551), wejście **62 594,8**, margin **17 861,69**, likwidacja **29 768,7**, PnL −9 755.
+- **ETH**: 11,805 ETH (16 539 USDC przy 1 401), wejście **1 882,52**, margin **10 801,31**, likwidacja **974,29**, PnL −5 684.
+- Zleceń otwartych: 0 (drabinka BTC 54–45k wypełniona). Wolne USDC ~2 350. Na OKX brak auto-dokładania marginu (isolated).
+- Dołek BTC 41 619 (5.12 noc, −21,5% pod realized 53k), ETH 1 323. Proponowane stopy „Tylko redukcja”:
+  BTC 30% @38k (likw→~26,1k), kolejne 30% @34k (→~20,1k); ETH 33% @1 200 (→~859).
+
 ## Kluczowe poziomy BTC
 - ATH 126 196 (−70% = 37 859, −75% = 31 549).
 - Średnie tygodniowe (29.11): 50W ~73 830 · 100W ~88 010 · **200W ~68 350 (opór)** · **300W ~57 830 (wsparcie, rośnie ~50 $/tydz.)**.
