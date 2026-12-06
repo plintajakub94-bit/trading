@@ -70,6 +70,8 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 - ETH: zamknięte kolejne ~1,65 ETH (~20%) przy ~1 390, zwrot do depozytu → **~6,611 ETH @ 1 882,52, margin 7 252,2,
   likwidacja 790,9**, PnL −3 251. BTC bez zmian: likwidacja **19 789,4**, margin 19 737.
 - 5.12 po południu nowe dołki: **BTC 40 787, ETH 1 242,5** (ok. 15:00 BTC 42 425 / ETH 1 301). Iran (Araqchi): powrót do dyplomacji warunkowo.
+- Dniówka 5.12: BTC O 45 443 H 45 880 L 40 787 C 43 018; ETH C 1 328. 6.12 odbicie: BTC do 47 293 (~46 000), ETH do 1 453 (~1 425).
+- 6.12 Drake/EF: krzywa BN254 niebezpieczna (Tornado Cash ~492 mln $, RAILGUN/Privacy Pools ~100 mln $); ETH L1 i zwykłe portfele bez ryzyka; BTC nie dotyczy.
 - OBA CELE OSIĄGNIĘTE (BTC < 24k, ETH < 850). Wolne USDC 0; rezerwa ~20 tys. zł poza giełdą (nie dokładać bez potrzeby).
 - Od teraz: brak zakupów na dźwigni, uśrednianie tylko spot; co tydzień kontrola likwidacji (funding);
   przy odbiciu (BTC 58–63k / ETH ~1 900+) zmniejszać pozycje lub wycofywać depozyt.
