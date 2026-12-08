@@ -82,6 +82,10 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 - **PLAN SPOT (5.12)**: uśrednianie tylko na spocie (BTC/USDC, ETH/USDC), bez dźwigni. Podział ~70% BTC / 30% ETH.
   Stała kwota co tydzień + dodatkowe porcje przy poziomach: BTC ~40k, ~37–38k (balanced), ~35k, ~31,5k; ETH ~1 200, ~1 000, ~880.
   Część rezerwy (~10 tys. zł) nietykalna – nie na spot. Spot nie służy do ratowania futures.
+  Harmonogram (8.12): start po FOMC (czw. 10.12), stała kwota ~120 USDC/tydz. (85 BTC / 35 ETH) do ~15.01.2027
+  (koniec „okna słabości” Cowena); limity ~1 700 USDC: BTC 40k 300 · 37,5k 450 · 32k 450, ETH 1 200 250 · 1 000 250.
+  ~15.01 bez nowego dołka pod 40,8k → niewypełnione limity podnieść / część kupić. Dzienne zamknięcie nad ~54k
+  (realized) → nie czekać na głębokie poziomy. Na alarm ETH 1 100 (+1 000 USDC do depozytu) – z nietykalnej części.
 
 ## STAN POZYCJI 5.12.2026 10:42
 - Zamknięte ~15% BTC i ~30% ETH przy BTC ~44,6k / ETH ~1 394; cały zwrot + rezerwa 2 370 dołożone do depozytów.
