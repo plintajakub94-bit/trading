@@ -74,6 +74,11 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 - Tydzień 30.11 zamknięty 46 400 (−22,6%) – nad bezpiecznikiem 44k. 8.12 ~21:40: BTC 47 700, ETH 1 437; wyższe dołki
   40 787 → 42 880 → 45 850 → 46 182; opór 48 745 / 50k / 52–54k. RSI BTC 4h 48 · 1D 26,6 · 1W 28,0 | ETH 46 · 28,6 · 28,9.
   F&G 6–13 od tygodnia, funding ~0, L/S kont ETH 3,15 (rośnie). Zapas: BTC −58%, ETH −45% do likwidacji. Ocena dnia −2.
+- FOMC 9.12: świeca 20:00 knot 50 903 → 49 101, odrobione. Dniówka 9.12: BTC O 47 297 H 51 066 L 46 812 C 50 418 (+6,6%),
+  ETH C 1 510 (H 1 541). 10.12 ~06:00: BTC 48 900, ETH 1 482.
+  MCO 10.12 (1D): reakcja w niebieskiej strefie wewnątrz pomarańczowej 24 310–44 083; pomarańczowa (4) może trwać → możliwy
+  jeszcze jeden dołek. Potwierdzenie dużego dołka dopiero po 5 falach w górę + 3 falach korekty. Opór: żółta linia ~55k.
+  Czerwona strefa odbicia (Fibo): 38,2% 54 754 · 50% 59 844 · 61,8% 65 407 · 78,6% 74 232.
 - 6.12 Drake/EF: krzywa BN254 niebezpieczna (Tornado Cash ~492 mln $, RAILGUN/Privacy Pools ~100 mln $); ETH L1 i zwykłe portfele bez ryzyka; BTC nie dotyczy.
 - OBA CELE OSIĄGNIĘTE (BTC < 24k, ETH < 850). Wolne USDC 0; rezerwa ~20 tys. zł poza giełdą (nie dokładać bez potrzeby).
 - Od teraz: brak zakupów na dźwigni, uśrednianie tylko spot; co tydzień kontrola likwidacji (funding);
