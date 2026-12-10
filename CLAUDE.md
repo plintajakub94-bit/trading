@@ -176,6 +176,9 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   FOMC 9.12.2026 (spodziewana podwyżka) = możliwa kapitulacja jak XII 2018 („dno na szczycie jastrzębiości”).
   Metale: niższe dołki, tydzień odbicia, potem niżej. Okno słabości do ~poł. I 2027; jeśli nie będzie niżej do tego
   czasu – raczej nie przez 8–10 mies. Bessa 59 tyg. (jak 2014) – w normie. Lekceważy dywergencje RSI/MACD.
+- Moje szacunki (10.12, po FOMC): dołek 40 787 = dno ~45%; odbicie do ~55k najpierw ~50%, do 58–63k ~35%;
+  nowy dołek < 40,8k (do ~lata 2027) ~55%; < 38k ~20%; < 32k ~8–10%; < 30k ~4%; likwidacja BTC (< 20k) ~1–2%;
+  ETH < 1 100 (alarm) ~15–20%; likwidacja ETH (< 791) ~3–5%.
 - Moje szacunki (5.12): balanced ~37–38k ~15–20%, BTC < 32k ~5–8%, < 30k (likw.) ~3–5%, < 20k ~1–3%; ETH < 1 000 ~10–15%.
 
 ## Bezpieczeństwo / prywatność
