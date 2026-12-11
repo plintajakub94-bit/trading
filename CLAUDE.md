@@ -180,6 +180,9 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   miesiąca, szczyt w połowie, reset do końca miesiąca; dołek XII = 5.12 (40 787). → szczyt ~poł. XII (51,1k z 9.12 lub
   trochę wyżej), potem spadek do końca XII / pocz. I (test dołka). CoinGlass 11.12: CVD spot −446 mln $ (spada od 51,1k),
   CVD futures +2,14 mld $ (longi na dźwigni łapią dołek) – niedźwiedzia rozbieżność; BTC ~46,8k.
+- CryptoGoos 11.12: BTCUSD/USDT.D (1M) ~4 530 (dołek miesiąca 3 964), dna 2019/2020/2023 przy linii ~2 000 → „dno jeszcze
+  nie”. Moja ocena: wskaźnik liczy spadek podwójnie (BTC↓ = USDT.D↑), dna ratio bywały PÓŹNIEJ niż dna ceny (2022/23);
+  linia 2 000 ≈ BTC 20k przy USDT.D 10% / ~28–30k przy 14–15%. Sygnał słaby, ale spójny ze scenariuszem testu dołka.
 - Moje szacunki (10.12, po FOMC): dołek 40 787 = dno ~45%; odbicie do ~55k najpierw ~50%, do 58–63k ~35%;
   nowy dołek < 40,8k (do ~lata 2027) ~55%; < 38k ~20%; < 32k ~8–10%; < 30k ~4%; likwidacja BTC (< 20k) ~1–2%;
   ETH < 1 100 (alarm) ~15–20%; likwidacja ETH (< 791) ~3–5%.
