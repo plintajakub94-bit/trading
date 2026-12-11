@@ -141,7 +141,9 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 
 ## Kontekst cyklu (29.11.2026)
 - Tylko ~45% podaży BTC na plusie (jak przy FTX 2022); LTH-SOPR ~0,65 (kapitulacja).
-- Wieloryby 1k–10k BTC: +121 tys. BTC w IV kw. 2026.
+- Wieloryby 1k–10k BTC: +121 tys. BTC w IV kw. 2026. UWAGA (analiza 10.12): Shark/Whale/Humpback razem w miesiącu
+  +97 BTC przy 370 tys. BTC przesunięć (99,97% kompensacji) – to głównie przetasowanie adresów (giełdy, ETF, custody),
+  nie akumulacja. Pojedynczej kohorty nie traktować jako sygnału; lepsze: salda giełd, przepływy ETF, podaż LTH.
 - Cena pod kosztem prądu kopania (~61 tys.), kapitulacja górników.
 - 500 dni do halvingu (11.04.2028) – historycznie strefa dna (2015, 2018, 2022), potem jeszcze 3–17% w dół.
 - Afera WLFI/USD1 (28.11): depeg USD1 do 0,94; obserwować.
