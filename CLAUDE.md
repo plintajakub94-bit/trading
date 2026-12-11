@@ -182,6 +182,9 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   miesiąca, szczyt w połowie, reset do końca miesiąca; dołek XII = 5.12 (40 787). → szczyt ~poł. XII (51,1k z 9.12 lub
   trochę wyżej), potem spadek do końca XII / pocz. I (test dołka). CoinGlass 11.12: CVD spot −446 mln $ (spada od 51,1k),
   CVD futures +2,14 mld $ (longi na dźwigni łapią dołek) – niedźwiedzia rozbieżność; BTC ~46,8k.
+- ETF cost basis (analiza 10.12, przepływy 11.01.2024–09.12.2026, 10 ETF bez GBTC): netto +50,26 mld $ (~572 tys. BTC);
+  koszt FIFO 90 832 · WAC 79 412 · LIFO 69 084; IBIT ~80 800, FBTC ~75 100. Przy 48k pod wodą 77–98% (WAC ~909 tys. BTC,
+  −31,5 mld $). Skupisko kosztów 65–75k = podaż „wyjść na zero” → opór (zgodny z 66–73k MCO i płynnością CoinGlass).
 - CryptoGoos 11.12: BTCUSD/USDT.D (1M) ~4 530 (dołek miesiąca 3 964), dna 2019/2020/2023 przy linii ~2 000 → „dno jeszcze
   nie”. Moja ocena: wskaźnik liczy spadek podwójnie (BTC↓ = USDT.D↑), dna ratio bywały PÓŹNIEJ niż dna ceny (2022/23);
   linia 2 000 ≈ BTC 20k przy USDT.D 10% / ~28–30k przy 14–15%. Sygnał słaby, ale spójny ze scenariuszem testu dołka.
