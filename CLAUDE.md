@@ -187,6 +187,9 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 - ETF cost basis (analiza 10.12, przepływy 11.01.2024–09.12.2026, 10 ETF bez GBTC): netto +50,26 mld $ (~572 tys. BTC);
   koszt FIFO 90 832 · WAC 79 412 · LIFO 69 084; IBIT ~80 800, FBTC ~75 100. Przy 48k pod wodą 77–98% (WAC ~909 tys. BTC,
   −31,5 mld $). Skupisko kosztów 65–75k = podaż „wyjść na zero” → opór (zgodny z 66–73k MCO i płynnością CoinGlass).
+- F&G 7-dniowa średnia 6,1 (tydz. 7.12) = rekord strachu (poprzedni VI 2022: 7,4 przy ~20k; dno 5 mies. później,
+  XI 2022 15,5k ≈ −22% od ceny / −12% od tygodniowego dołka). Analogia 1:1 → dno ~V 2027 przy ~36–38k (= balanced).
+  Ale III 2020 skrajny strach = samo dno. Próba 1–2 przypadków. Tydzień 7.12: O 46 378 H 51 002 L 45 637 C ~48 000.
 - CryptoGoos 11.12: BTCUSD/USDT.D (1M) ~4 530 (dołek miesiąca 3 964), dna 2019/2020/2023 przy linii ~2 000 → „dno jeszcze
   nie”. Moja ocena: wskaźnik liczy spadek podwójnie (BTC↓ = USDT.D↑), dna ratio bywały PÓŹNIEJ niż dna ceny (2022/23);
   linia 2 000 ≈ BTC 20k przy USDT.D 10% / ~28–30k przy 14–15%. Sygnał słaby, ale spójny ze scenariuszem testu dołka.
