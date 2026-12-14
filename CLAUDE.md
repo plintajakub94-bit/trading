@@ -194,6 +194,10 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   Crypto Rover 14.12: „pękła 7-letnia linia trendu (1M, log od 2017)” – to ta sama linia co dół kanału log w strefie
   57,8–59,5k; pękła już 3–4.12. Potwierdzenie = zamknięcie miesiąca XII (31.12) pod nią. Teraz linia = opór ~58–60k
   (zgodny ze strefą redukcji 58–63k).
+- Katalizatory 2027 (post z X, 14.12, niezweryfikowane poza EO 401(k) z 7.08.2025): 31.01.2027 szkice BIP odpornych
+  na komputery kwantowe; 16.02.2027 wchodzą przepisy DoL o alternatywach w 401(k) (rynek ~10,8 bln $). Moja ocena:
+  długoterminowo plus, krótkoterminowo mały wpływ (dostęp ≠ alokacja, adopcja latami; BIP = szkic, wdrożenie lata;
+  spór o zamrożenie starych monet = możliwa zmienność). Terminy zbieżne z końcem „okna słabości” (poł. I).
 - CryptoGoos 11.12: BTCUSD/USDT.D (1M) ~4 530 (dołek miesiąca 3 964), dna 2019/2020/2023 przy linii ~2 000 → „dno jeszcze
   nie”. Moja ocena: wskaźnik liczy spadek podwójnie (BTC↓ = USDT.D↑), dna ratio bywały PÓŹNIEJ niż dna ceny (2022/23);
   linia 2 000 ≈ BTC 20k przy USDT.D 10% / ~28–30k przy 14–15%. Sygnał słaby, ale spójny ze scenariuszem testu dołka.
