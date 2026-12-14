@@ -190,6 +190,10 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
 - F&G 7-dniowa średnia 6,1 (tydz. 7.12) = rekord strachu (poprzedni VI 2022: 7,4 przy ~20k; dno 5 mies. później,
   XI 2022 15,5k ≈ −22% od ceny / −12% od tygodniowego dołka). Analogia 1:1 → dno ~V 2027 przy ~36–38k (= balanced).
   Ale III 2020 skrajny strach = samo dno. Próba 1–2 przypadków. Tydzień 7.12: O 46 378 H 51 002 L 45 637 C ~48 000.
+- Tydzień 7.12 zamknięty **47 582** (+2,5%), L 45 625 – nad bezpiecznikiem 44k. 14.12 rano BTC ~46 600, ETH ~1 435.
+  Crypto Rover 14.12: „pękła 7-letnia linia trendu (1M, log od 2017)” – to ta sama linia co dół kanału log w strefie
+  57,8–59,5k; pękła już 3–4.12. Potwierdzenie = zamknięcie miesiąca XII (31.12) pod nią. Teraz linia = opór ~58–60k
+  (zgodny ze strefą redukcji 58–63k).
 - CryptoGoos 11.12: BTCUSD/USDT.D (1M) ~4 530 (dołek miesiąca 3 964), dna 2019/2020/2023 przy linii ~2 000 → „dno jeszcze
   nie”. Moja ocena: wskaźnik liczy spadek podwójnie (BTC↓ = USDT.D↑), dna ratio bywały PÓŹNIEJ niż dna ceny (2022/23);
   linia 2 000 ≈ BTC 20k przy USDT.D 10% / ~28–30k przy 14–15%. Sygnał słaby, ale spójny ze scenariuszem testu dołka.
