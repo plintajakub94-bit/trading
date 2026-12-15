@@ -81,6 +81,9 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   Czerwona strefa odbicia (Fibo): 38,2% 54 754 · 50% 59 844 · 61,8% 65 407 · 78,6% 74 232.
 - 13.12 Vitalik: „jeśli Ethereum padnie przez apokalipsę AI w cyberbezpieczeństwie, mój majątek spadnie o ~90% – nie
   sprzedaję, przetrwamy”. = potwierdzenie, że narracja „AI łamie kryptografię/kontrakty” waży na ETH; ryzyko ogonowe ETH > BTC.
+- 11.12 kolejka wyjścia ze stakingu ETH: 1,51 mln ETH (z 37 tys. 30.11, ×40 w 11 dni), czekanie ~27 dni, najwięcej od XI 2025
+  (rekord 2,68 mln 12.09.2025). ~2,1 mld $ przy 1 386; ~56 tys. ETH/dzień do odblokowania do ~poł. I. Unstake ≠ sprzedaż
+  (rotacje operatorów/LST, IX 2025 Kiln) – ale nawis podaży na okno słabości ETH; obserwować kolejkę wejścia i salda giełd.
 - 6.12 Drake/EF: krzywa BN254 niebezpieczna (Tornado Cash ~492 mln $, RAILGUN/Privacy Pools ~100 mln $); ETH L1 i zwykłe portfele bez ryzyka; BTC nie dotyczy.
 - OBA CELE OSIĄGNIĘTE (BTC < 24k, ETH < 850). Wolne USDC 0; rezerwa ~20 tys. zł poza giełdą (nie dokładać bez potrzeby).
 - Od teraz: brak zakupów na dźwigni, uśrednianie tylko spot; co tydzień kontrola likwidacji (funding);
