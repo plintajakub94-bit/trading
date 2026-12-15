@@ -197,6 +197,10 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   MACD/RSI intraday spadkowe, pod EMA; wsparcia ~46k (słabe, już przebite) i ~41,5k (mocniejsze, knot/OB 4.12).
   Salomon CST 14.12: CVD perp przechodzi z longów na shorty, spot dalej sprzedaje → możliwy impuls w dół
   (15.12 zejście do 43,6k = częściowo zrealizowane). Kontra: dużo shortów przy wyprzedaniu = paliwo na short squeeze.
+  Analityk PL 15.12 (makro, byczy sygnał): CapitalFlow – kapitał od rana do Tajwanu (półprzewodniki); Oracle (uważany
+  za najsłabsze ogniwo AI) wyniki lepsze od oczekiwań; Truflation – inflacja spada (tania ropa); PPI 15.12 14:30 PL –
+  niższe → szansa, że FED odpuści podwyżkę w I / gołębsze kropki 2027. BTC dołączy dopiero po trwałym trendzie akcji
+  (opóźnienie). Spójne z Cowenem: koniec podwyżek = paliwo dla BTC, ale nie natychmiast.
 - ETF cost basis (analiza 10.12, przepływy 11.01.2024–09.12.2026, 10 ETF bez GBTC): netto +50,26 mld $ (~572 tys. BTC);
   koszt FIFO 90 832 · WAC 79 412 · LIFO 69 084; IBIT ~80 800, FBTC ~75 100. Przy 48k pod wodą 77–98% (WAC ~909 tys. BTC,
   −31,5 mld $). Skupisko kosztów 65–75k = podaż „wyjść na zero” → opór (zgodny z 66–73k MCO i płynnością CoinGlass).
