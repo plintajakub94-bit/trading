@@ -184,6 +184,11 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   miesiąca, szczyt w połowie, reset do końca miesiąca; dołek XII = 5.12 (40 787). → szczyt ~poł. XII (51,1k z 9.12 lub
   trochę wyżej), potem spadek do końca XII / pocz. I (test dołka). CoinGlass 11.12: CVD spot −446 mln $ (spada od 51,1k),
   CVD futures +2,14 mld $ (longi na dźwigni łapią dołek) – niedźwiedzia rozbieżność; BTC ~46,8k.
+- Cowen 15.12: słabość prawdopodobnie do końca roku (akcje ciągną w dół). W 2018 i 2022 cenowe dno przyszło 2–3 tyg.
+  PO tygodniowej świecy kapitulacyjnej (u nas tydzień 30.11, dołek 40 787 5.12 → okno ~19–26.12). Wiatry przeciwne: DXY↑,
+  długie rentowności↑, sezonowość roku midterm, korekta akcji. CPI ~3,6% (2018 ~2%). Im dłużej spadają akcje, tym
+  większa szansa wycofania z wyceny ≥1 podwyżki → gdy BTC/metale „wywęszą” koniec podwyżek, wzrosty. 15.12 ~rano:
+  BTC 44 270 (L24h 44 189), ETH 1 370 – zejście pod bezpiecznik tyg. 44k (liczy się zamknięcie pon. 21.12 01:00).
 - ETF cost basis (analiza 10.12, przepływy 11.01.2024–09.12.2026, 10 ETF bez GBTC): netto +50,26 mld $ (~572 tys. BTC);
   koszt FIFO 90 832 · WAC 79 412 · LIFO 69 084; IBIT ~80 800, FBTC ~75 100. Przy 48k pod wodą 77–98% (WAC ~909 tys. BTC,
   −31,5 mld $). Skupisko kosztów 65–75k = podaż „wyjść na zero” → opór (zgodny z 66–73k MCO i płynnością CoinGlass).
