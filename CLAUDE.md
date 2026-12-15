@@ -201,6 +201,9 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   za najsłabsze ogniwo AI) wyniki lepsze od oczekiwań; Truflation – inflacja spada (tania ropa); PPI 15.12 14:30 PL –
   niższe → szansa, że FED odpuści podwyżkę w I / gołębsze kropki 2027. BTC dołączy dopiero po trwałym trendzie akcji
   (opóźnienie). Spójne z Cowenem: koniec podwyżek = paliwo dla BTC, ale nie natychmiast.
+  15.12 ~17:00 Nasdaq 100 death cross (50D < 200D), pierwszy od IV 2025 (tamten wypadł tuż PO dołku – sygnał opóźniony).
+  Ocena: wskaźnik spóźniony, po ostrym spadku często blisko dna; potwierdza korektę akcji, nie przesądza dalszych spadków.
+  17:16: BTC 44 911, ETH 1 381.
 - ETF cost basis (analiza 10.12, przepływy 11.01.2024–09.12.2026, 10 ETF bez GBTC): netto +50,26 mld $ (~572 tys. BTC);
   koszt FIFO 90 832 · WAC 79 412 · LIFO 69 084; IBIT ~80 800, FBTC ~75 100. Przy 48k pod wodą 77–98% (WAC ~909 tys. BTC,
   −31,5 mld $). Skupisko kosztów 65–75k = podaż „wyjść na zero” → opór (zgodny z 66–73k MCO i płynnością CoinGlass).
