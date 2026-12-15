@@ -195,6 +195,8 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   15.12 ~12:50: dołek dnia BTC 43 646 / ETH 1 350 → odbicie do 45 380 / 1 386 (pula płynności 45–43k częściowo zebrana).
   Analityk PL 15.12: bias niedźwiedzi na tydzień (hedge-short), cena przy POC = NTZ, CVD – absorpcja popytu,
   MACD/RSI intraday spadkowe, pod EMA; wsparcia ~46k (słabe, już przebite) i ~41,5k (mocniejsze, knot/OB 4.12).
+  Salomon CST 14.12: CVD perp przechodzi z longów na shorty, spot dalej sprzedaje → możliwy impuls w dół
+  (15.12 zejście do 43,6k = częściowo zrealizowane). Kontra: dużo shortów przy wyprzedaniu = paliwo na short squeeze.
 - ETF cost basis (analiza 10.12, przepływy 11.01.2024–09.12.2026, 10 ETF bez GBTC): netto +50,26 mld $ (~572 tys. BTC);
   koszt FIFO 90 832 · WAC 79 412 · LIFO 69 084; IBIT ~80 800, FBTC ~75 100. Przy 48k pod wodą 77–98% (WAC ~909 tys. BTC,
   −31,5 mld $). Skupisko kosztów 65–75k = podaż „wyjść na zero” → opór (zgodny z 66–73k MCO i płynnością CoinGlass).
