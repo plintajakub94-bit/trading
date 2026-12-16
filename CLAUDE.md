@@ -172,6 +172,9 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   – pytanie, czy tam dno. Fałszywa etykieta Satoshi (hack Arkham) 5.12 ~11:30 → knot 41 916; likwidacje 24h 3,84 mld $; F&G 6–9.
 - **MCO ETH long-term 5.12**: fala C/y w strefie **1 062,57 (38,2%) – 663,94 (50%)**, 100% (C=A) **858,04**; długoterminowo 123,6% ~10 109.
   Likwidacja ETH 790,9 W ŚRODKU tej strefy → alarm ETH 1 100: dołożyć ~1 000 USDC z rezerwy zł (→ likw. ~640).
+  MCO 16.12 (1W, ~05:00): ten sam scenariusz – dopóki ETH pod oporami 23,6% 1 507,52 / 38,2% 1 699,72 / 50% 1 872,83,
+  cel strefa 1 062,57–663,94 (858 w środku). 16.12 ~05:30 ETH 1 406, BTC 45 008. Wcześniej (15.12 wieczorem)
+  rekomendowałem opcję B: zamknąć ETH (zwrot ~4 000 USDC), BTC zostaje; użytkownik niezdecydowany, zmęczony psychicznie.
 - Benjamin Cowen „Ethereum: Dubious Speculation” (28.11.2026): ETH/BTC krwawi przy zacieśnianiu; odbicie ETH/BTC
   ok. poł.–koniec XII do początku 2027, potem znowu w dół. ETH spada szybciej niż BTC. „Okno słabości” ETH jeszcze
   4–6 tyg. (do ~poł. I 2027), potem trudno być niedźwiedziem, bessa się kończy. Pytanie: niższy dołek (2018) czy
