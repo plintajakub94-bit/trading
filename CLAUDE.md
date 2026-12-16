@@ -207,6 +207,9 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   15.12 ~17:00 Nasdaq 100 death cross (50D < 200D), pierwszy od IV 2025 (tamten wypadł tuż PO dołku – sygnał opóźniony).
   Ocena: wskaźnik spóźniony, po ostrym spadku często blisko dna; potwierdza korektę akcji, nie przesądza dalszych spadków.
   17:16: BTC 44 911, ETH 1 381.
+  Cowen 16.12 (żart „symulacja”): S&P 500 w 2. kadencji Trumpa idzie niemal 1:1 jak w 1. (2017–2018). Analogia:
+  słabość IX–XII 2018, dno SPX 24.12.2018 (−20%), potem 2019 +29%; BTC dno 15.12.2018 (3,2k), w 2019 do 13,8k.
+  Jeśli analogia trwa → dno akcji ~koniec XII 2026, potem mocny 2027.
 - ETF cost basis (analiza 10.12, przepływy 11.01.2024–09.12.2026, 10 ETF bez GBTC): netto +50,26 mld $ (~572 tys. BTC);
   koszt FIFO 90 832 · WAC 79 412 · LIFO 69 084; IBIT ~80 800, FBTC ~75 100. Przy 48k pod wodą 77–98% (WAC ~909 tys. BTC,
   −31,5 mld $). Skupisko kosztów 65–75k = podaż „wyjść na zero” → opór (zgodny z 66–73k MCO i płynnością CoinGlass).
