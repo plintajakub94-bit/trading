@@ -210,6 +210,10 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   Cowen 16.12 (żart „symulacja”): S&P 500 w 2. kadencji Trumpa idzie niemal 1:1 jak w 1. (2017–2018). Analogia:
   słabość IX–XII 2018, dno SPX 24.12.2018 (−20%), potem 2019 +29%; BTC dno 15.12.2018 (3,2k), w 2019 do 13,8k.
   Jeśli analogia trwa → dno akcji ~koniec XII 2026, potem mocny 2027.
+  16–17.12: dołek BTC 42 464 / ETH 1 303 (wyższy niż 40 787 / 1 242), 17.12 ~03:35 odbicie do 45 194 / 1 439.
+  STH-SOPR (CheckOnChain, Crypto Stasiak 17.12): najgłębszy spadek na wykresie, na poziomie/pod dołkiem III 2020 –
+  krótkoterminowi sprzedają z rekordową stratą = kapitulacja. Historycznie takie wyrzuty ≈ lokalne dna (III 2020,
+  VI i XI 2022), choć w bessie potrafiły się powtarzać. Spójne z oknem dna Cowena ~19–26.12.
 - ETF cost basis (analiza 10.12, przepływy 11.01.2024–09.12.2026, 10 ETF bez GBTC): netto +50,26 mld $ (~572 tys. BTC);
   koszt FIFO 90 832 · WAC 79 412 · LIFO 69 084; IBIT ~80 800, FBTC ~75 100. Przy 48k pod wodą 77–98% (WAC ~909 tys. BTC,
   −31,5 mld $). Skupisko kosztów 65–75k = podaż „wyjść na zero” → opór (zgodny z 66–73k MCO i płynnością CoinGlass).
