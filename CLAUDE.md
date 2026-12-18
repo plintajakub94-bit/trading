@@ -214,6 +214,11 @@ MVRV/realized price (BTC i ETH), STH-SOPR, heatmapa likwidacji. Ocena dnia −10
   STH-SOPR (CheckOnChain, Crypto Stasiak 17.12): najgłębszy spadek na wykresie, na poziomie/pod dołkiem III 2020 –
   krótkoterminowi sprzedają z rekordową stratą = kapitulacja. Historycznie takie wyrzuty ≈ lokalne dna (III 2020,
   VI i XI 2022), choć w bessie potrafiły się powtarzać. Spójne z oknem dna Cowena ~19–26.12.
+  Takuri (@BearPigManDog, 17.12, 1W): wybity kanał wzrostowy → „T” (powrót do poziomu startu) = pozioma linia
+  z 2022 ~17–18k (węzeł wolumenu), rysunek do ~2027. = POD likwidacją BTC 19 789! Ocena: znany niedźwiedź, wzór
+  „za każdym razem” to wybiórczość; −86% od ATH (więcej niż 2018 −84%, wbrew malejącym spadkom). Szansa < 20k ~1–2%,
+  ale to argument, by przy odbiciu obniżyć likwidację BTC (np. zwrot z ETH do depozytu BTC → ~11k).
+  18.12 ~02:20: BTC 44 031 (L24h 43 838), ETH 1 430 (H 1 507).
 - ETF cost basis (analiza 10.12, przepływy 11.01.2024–09.12.2026, 10 ETF bez GBTC): netto +50,26 mld $ (~572 tys. BTC);
   koszt FIFO 90 832 · WAC 79 412 · LIFO 69 084; IBIT ~80 800, FBTC ~75 100. Przy 48k pod wodą 77–98% (WAC ~909 tys. BTC,
   −31,5 mld $). Skupisko kosztów 65–75k = podaż „wyjść na zero” → opór (zgodny z 66–73k MCO i płynnością CoinGlass).
